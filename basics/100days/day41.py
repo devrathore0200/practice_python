@@ -1,0 +1,1 @@
+# short hand properties already cover in day 11
